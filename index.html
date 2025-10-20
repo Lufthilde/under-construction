@@ -221,6 +221,43 @@
         border-color: rgba(255, 255, 255, 0.5);
       }
 
+      .impressum {
+        font-size: 0.8em;
+        opacity: 0.8;
+        margin-top: 40px;
+        padding-top: 30px;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 15px;
+        padding: 25px;
+        margin-top: 40px;
+      }
+
+      .impressum h4 {
+        font-size: 1.1em;
+        margin-bottom: 15px;
+        color: rgba(255, 255, 255, 0.9);
+        font-weight: 400;
+      }
+
+      .impressum p {
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9em;
+      }
+
+      .impressum a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      .impressum a:hover {
+        color: rgba(255, 255, 255, 1);
+        text-decoration: underline;
+      }
+
       @media (max-width: 768px) {
         .container {
           margin: 20px;
@@ -254,16 +291,10 @@
       }
     </style>
   </head>
-  <div class="impressum" style="font-size: 0.8em; opacity: 0.7; margin-top: 40px; text-align: center;">
-    <h4>Impressum</h4>
-    <p>
-        Claudia Sekot<br>
-        Feiblmühl 8<br>
-        4293 Bad Zell<br>
-        E-Mail: info@blackdot-designs.com<br>
-        GISA: 38820199
-    </p>
-</div>
+  <div
+    class="impressum"
+    style="font-size: 0.8em; opacity: 0.7; margin-top: 40px; text-align: center"
+  ></div>
   <body>
     <div class="container">
       <img
@@ -327,6 +358,19 @@
         <h4>🗓️ Voraussichtlich verfügbar</h4>
         <p>
           Dezember 2025 - Vollständiger Launch mit Portfolio und Kontaktbereich
+        </p>
+      </div>
+      <div class="impressum">
+        <h4>Impressum</h4>
+        <p>
+          Claudia Sekot<br />
+          Feiblmühl 8<br />
+          4293 Bad Zell<br />
+          E-Mail:
+          <a href="mailto:info@blackdot-designs.com"
+            >info@blackdot-designs.com</a
+          ><br />
+          GISA: 38820199
         </p>
       </div>
     </div>
